@@ -1,0 +1,19 @@
+{
+  "name": "axios-tools",
+  "version": "1.0.0",
+  "description": "A collection of tools for working with Axios",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "axios",
+    "tools",
+    "utilities"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "axios": "^1.13.2"
+  }
+}
